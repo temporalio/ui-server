@@ -1,0 +1,1 @@
+import{n as e}from"./CARr-FO_.js";var t=(t,{escapeValue:n,...r}={})=>{let[i,...a]=t.split(`.`);if(i&&a.length>0){let t=a.join(`.`),o={...r};return n!==void 0&&(o.interpolation={escapeValue:n}),e(`${i}:${t}`,o)}return t};export{t};
