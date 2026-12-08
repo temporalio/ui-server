@@ -1,0 +1,1 @@
+import{n as e,t}from"./Bwd5kNY7.js";function n(e){return window.atob(e).split(``).map(function(e){return`%`+(`00`+e.charCodeAt(0).toString(16)).slice(-2)}).join(``)}function r(e){return decodeURIComponent(n(e))}function i(n){try{return e(t(window.atob(n)))}catch{return n}}var a=(e,t=!0)=>{if(!t)return e;try{return r(e)}catch{return i(e)}};export{a as t};
