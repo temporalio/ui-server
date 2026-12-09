@@ -1,0 +1,1 @@
+var e=(e,t)=>{if(!e||!t)return!1;if(t===`cloud`)return!0;let[n,r,i]=e.split(`.`).map(Number),[a,o,s]=t.split(`.`).map(Number);return n===a?r===o?i===void 0||s>=i:r===void 0||o>r:a>n};export{e as t};
