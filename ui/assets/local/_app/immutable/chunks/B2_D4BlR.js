@@ -1,0 +1,1 @@
+import{u as e}from"./Dz5GqT-s.js";import{a as t}from"./Cy-J7JW0.js";import{t as n}from"./BTtuOr7k.js";var r=r=>{if(!r.executionTime||!r.startTime)return!1;let i=e(r.executionTime,r.startTime),a=n(r);return!i||r.endTime||t(r.startTime,a)?!1:t(r.executionTime,a)};export{r as t};
