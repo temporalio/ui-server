@@ -1,0 +1,1 @@
+var e=[`Running`,`Paused`,`TimedOut`,`Completed`,`Failed`,`ContinuedAsNew`,`Canceled`,`Terminated`];function t(t){return e.includes(t)}function n(e){return e.isRunning||e.isPaused}[...e];export{t as n,e as r,n as t};

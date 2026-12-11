@@ -1,1 +1,0 @@
-import{N as e,P as t}from"./Dz5GqT-s.js";import{o as n}from"./DTK3zxl7.js";var r=36e5;function i(i,a){e(2,arguments);var o=t(a);return n(i,o*r)}export{i as t};

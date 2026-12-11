@@ -1,0 +1,1 @@
+import{Ut as e,zt as t}from"./C8w7rVtI.js";var n=`core-context`,r=t=>{e(n,t)};function i(){return t(n)}function a(){return i().getUserIdentifier()}export{r as n,a as t};

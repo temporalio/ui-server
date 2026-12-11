@@ -1,0 +1,1 @@
+import{F as e,Ht as t,R as n,Vt as r,dt as i,j as a,z as o}from"./C8w7rVtI.js";import"./B8UK1oE5.js";function s(s,c){t(c,!0);var l=o(),u=i(l),d=e=>{var t=o(),r=i(t);a(r,()=>c.children),n(e,t)};e(u,e=>{var t;(t=c.namespace)!=null&&(t=t.namespaceInfo)!=null&&(t=t.capabilities)!=null&&t.standaloneActivityStartDelay&&e(d)}),n(s,l),r()}export{s as t};
