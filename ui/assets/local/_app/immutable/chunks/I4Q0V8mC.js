@@ -1,1 +1,0 @@
-import{Lt as e}from"./C8w7rVtI.js";import"./CNNxj96h.js";import{t}from"./mABeHE57.js";var n=t(`lastNamespace`,`default`,!0),r=e([]),i=e(!1);export{r as n,i as r,n as t};
