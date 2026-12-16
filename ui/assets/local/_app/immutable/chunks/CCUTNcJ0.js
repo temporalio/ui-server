@@ -1,0 +1,1 @@
+import{X as e,bt as t,ht as n}from"./B879Vw59.js";function r(r){let i=t(()=>{r()});return{get value(){return e(i)},set value(e){n(i,e)}}}export{r as t};

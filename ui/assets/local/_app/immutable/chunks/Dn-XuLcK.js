@@ -1,0 +1,1 @@
+import"./B8UK1oE5.js";import{B as e,R as t}from"./B879Vw59.js";var n=e(`<hr tabindex="-1" aria-hidden="true" class="w-full border-primary"/>`);function r(e){var r=n();t(e,r)}export{r as t};

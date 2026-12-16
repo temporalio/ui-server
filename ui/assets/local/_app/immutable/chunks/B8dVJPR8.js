@@ -1,0 +1,1 @@
+import{t as e}from"./DOCEK3F6.js";var t=(t,n={style:`long`,type:`conjunction`})=>new Intl.ListFormat(e.language,n).format(t);export{t};

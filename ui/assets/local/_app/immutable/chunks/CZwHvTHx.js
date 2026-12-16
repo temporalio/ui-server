@@ -1,0 +1,1 @@
+import{Ut as e,zt as t}from"./B879Vw59.js";var n=`core-context`,r=t=>{e(n,t)};function i(){return t(n)}function a(){return i().getUserIdentifier()}export{r as n,a as t};

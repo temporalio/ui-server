@@ -1,0 +1,1 @@
+import{t as e}from"./DBJ9S6Sg.js";import"./B879Vw59.js";var t=new e(`(prefers-reduced-motion: reduce)`);export{t};

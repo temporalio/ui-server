@@ -1,0 +1,1 @@
+import{t as e}from"./D31MuW1c.js";import{t}from"./H8t19GVA.js";function n(n){let r=(typeof n==`object`&&n&&`message`in n&&typeof n.message==`string`?n.message.trim():``)||e(`common.unknown-error`),i=t(n)?n.statusCode:void 0;return i?`${i}: ${r}`:r}export{n as t};
