@@ -1,0 +1,1 @@
+import"./DP39n5Jn.js";var e=e=>e?!!(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey):!1;export{e as t};

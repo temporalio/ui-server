@@ -1,1 +1,0 @@
-import{Nt as e}from"./C8w7rVtI.js";import"./BJ8rcu7f.js";import{n as t}from"./DD8G5YsG.js";var n=e([t],([e])=>{var t;return(t=e.data)==null?void 0:t.cluster}),r=e([t],([e])=>e.data.settings),i=e([n],([e])=>e==null?void 0:e.serverVersion),a=e([r],([e])=>e==null?void 0:e.version);export{n as i,a as n,r,i as t};

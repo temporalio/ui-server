@@ -1,1 +1,0 @@
-import{Bt as e,Ft as t,zt as n}from"./C8w7rVtI.js";import"./BJ8rcu7f.js";var r=`CoreUser`,i=t({namespaceWriteDisabled:()=>!1,isActivityCommandsDisabled:!1,isExecutionChainPageEnabled:!1}),a=()=>e(`CoreUser`)?n(r):i;export{a as t};
