@@ -111,3 +111,38 @@ jobs:
               "release_url": "${{ env.GITHUB_RELEASE_URL }}"
             }
 
+
+  dispatch-vis:
+    runs-on: ubuntu-latest
+    needs: [release-docker]
+    if: ${{ vars.VERSION_INFO_REPO != '' }}
+    steps:
+      - name: Check release version
+        id: version
+        run: |
+          VERSION="${GITHUB_RELEASE_TAG_NAME#v}"
+          if [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipping the version info dispatch for $GITHUB_RELEASE_TAG_NAME"
+          fi
+
+      - name: Prepare token
+        id: token
+        if: steps.version.outputs.version != ''
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2.2.2
+        with:
+          app-id: ${{ secrets.TEMPORAL_CICD_APP_ID }}
+          private-key: ${{ secrets.TEMPORAL_CICD_PRIVATE_KEY }}
+          owner: temporalio
+          repositories: ${{ vars.VERSION_INFO_REPO }}
+
+      - name: Dispatch the UI release to the version info service
+        if: steps.version.outputs.version != ''
+        env:
+          GH_TOKEN: ${{ steps.token.outputs.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+          VERSION_INFO_REPO: ${{ vars.VERSION_INFO_REPO }}
+        run: |
+          gh workflow run ui-release.yml -R "temporalio/$VERSION_INFO_REPO" -r main \
+            -f version="$VERSION" -f release-time="$(date -Iseconds)"
