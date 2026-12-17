@@ -1,0 +1,1 @@
+import{a as e}from"./Ce2Cel2-.js";import{d as t}from"./BhRiqhCe.js";import{t as n}from"./CPhSyLr7.js";var r=r=>{if(!r.executionTime||!r.startTime)return!1;let i=t(r.executionTime,r.startTime),a=n(r);return!i||r.endTime||e(r.startTime,a)?!1:e(r.executionTime,a)};export{r as t};
