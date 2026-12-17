@@ -1,1 +1,0 @@
-import"../chunks/B8UK1oE5.js";import{At as e,kt as t}from"../chunks/B879Vw59.js";import{t as n}from"../chunks/D8SQySA5.js";import{n as r}from"../chunks/Bg5d1CZl.js";function i(i){let a=()=>e(r,`$importEvents`,o),[o,s]=t();n(i,{get events(){return a()}}),s()}export{i as component};
